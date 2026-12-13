@@ -1,0 +1,11 @@
+{
+  "name": "Mind Spark: Cosmic Quest",
+  "short_name": "Mind Spark",
+  "description": "Explore the stars through daily brain challenges.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#080d24",
+  "theme_color": "#080d24",
+  "orientation": "portrait",
+  "icons": []
+}
